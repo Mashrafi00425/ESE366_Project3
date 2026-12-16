@@ -1,0 +1,13 @@
+for h in 64 128 256; do ./cpu_check models/h$h.bin || exit 1; done
+CPU checkpoint h=64 probabilities sum=1; PASS
+CPU checkpoint h=128 probabilities sum=1; PASS
+CPU checkpoint h=256 probabilities sum=1; PASS
+test_annealing (test_optimizer.Test.test_annealing) ... ok
+test_candidates (test_optimizer.Test.test_candidates) ... ok
+test_weights (test_optimizer.Test.test_weights) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.021s
+
+OK
+New Project 3 native CUDA tests NOT RUN.

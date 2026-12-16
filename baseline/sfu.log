@@ -1,0 +1,2 @@
+Device: Orin; CC 8.7; SMs 8; RAM MiB 7546; warp size 32; max threads/block 1024
+Fast __expf 0.0360374 ms; expf 0.0360458 ms; max difference 1.19209e-07

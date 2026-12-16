@@ -1,0 +1,13 @@
+Dataset=CIFAR-10 binary
+Training images=45000
+Validation images=5000
+Test images=10000
+Initial validation accuracy=0.439000
+After incremental validation accuracy=0.427200
+Final test accuracy=0.421500
+Final test loss=1.606228
+GPU-only batch1 inference ms=0.209837
+GPU-only batched inference ms=0.357050
+Batched inference images=64
+Hidden neurons=128
+Tile size=16

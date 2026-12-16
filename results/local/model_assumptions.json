@@ -1,0 +1,22 @@
+{
+  "historical_median_square_gflops": {
+    "(8, 0)": 72.9973,
+    "(8, 1)": 89.19545,
+    "(16, 0)": 132.0865,
+    "(16, 1)": 167.312,
+    "(32, 0)": 127.01,
+    "(32, 1)": 167.38799999999998
+  },
+  "historical_min_square_ms_proxy": 0.0115008,
+  "assumed_transfer_GB_s": 10,
+  "device_reference_assumptions": {
+    "sms": 8,
+    "threads_sm": 1536,
+    "regs_sm": 65536,
+    "shared_sm": 167936,
+    "l2": 2097152,
+    "l1_unified": 196608
+  },
+  "accuracy_penalty": "disabled: FP32-only structural scenario, no labels",
+  "provenance": "offline analytical scenario, not hardware performance measurements"
+}

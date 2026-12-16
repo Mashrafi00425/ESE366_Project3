@@ -1,0 +1,3 @@
+#include "cpu.hpp"
+#include <iostream>
+int main(int argc,char**argv){try{auto m=load_model(argc>1?argv[1]:"models/h128.bin");std::vector<float>x(D,.5f),z(m.h),a(m.h),l(C),o(C),p(C);cpu_mm(x.data(),m.w1.data(),z.data(),1,m.h,D);cpu_element(1,z.data(),m.b1.data(),a.data(),1,m.h);cpu_mm(a.data(),m.w2.data(),l.data(),1,C,m.h);cpu_element(3,l.data(),m.b2.data(),o.data(),1,m.h);cpu_element(4,o.data(),nullptr,p.data(),1,m.h);float sum=0;for(float v:p){if(!std::isfinite(v)||v<0) return 2;sum+=v;}if(std::abs(sum-1)>1e-5) return 3;std::cout<<"CPU checkpoint h="<<m.h<<" probabilities sum="<<sum<<"; PASS\n";return 0;}catch(const std::exception&e){std::cerr<<e.what()<<"\n";return 1;}}

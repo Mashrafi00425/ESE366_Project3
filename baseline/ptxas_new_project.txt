@@ -1,0 +1,76 @@
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_Z14softmaxVariantILb0EEvPKfPfi' for 'sm_87'
+ptxas info    : Function properties for _Z14softmaxVariantILb0EEvPKfPfi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 34 registers, used 0 barriers, 372 bytes cmem[0]
+ptxas info    : Compile time = 37.643 ms
+ptxas info    : Compiling entry function '_Z14softmaxVariantILb1EEvPKfPfi' for 'sm_87'
+ptxas info    : Function properties for _Z14softmaxVariantILb1EEvPKfPfi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 26 registers, used 0 barriers, 372 bytes cmem[0]
+ptxas info    : Compile time = 32.732 ms
+ptxas info    : Compiling entry function '_Z7biasSGDPfPKfiif' for 'sm_87'
+ptxas info    : Function properties for _Z7biasSGDPfPKfiif
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers, 380 bytes cmem[0]
+ptxas info    : Compile time = 10.204 ms
+ptxas info    : Compiling entry function '_Z9weightSGDPfPKfif' for 'sm_87'
+ptxas info    : Function properties for _Z9weightSGDPfPKfif
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 10 registers, used 0 barriers, 376 bytes cmem[0]
+ptxas info    : Compile time = 2.114 ms
+ptxas info    : Compiling entry function '_Z12reluBackwardPfPKfi' for 'sm_87'
+ptxas info    : Function properties for _Z12reluBackwardPfPKfi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 6 registers, used 0 barriers, 372 bytes cmem[0]
+ptxas info    : Compile time = 2.333 ms
+ptxas info    : Compiling entry function '_Z11softmaxLossPKfPKhPfS3_Pii' for 'sm_87'
+ptxas info    : Function properties for _Z11softmaxLossPKfPKhPfS3_Pii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers, 396 bytes cmem[0]
+ptxas info    : Compile time = 52.964 ms
+ptxas info    : Compiling entry function '_Z7addBiasPfPKfii' for 'sm_87'
+ptxas info    : Function properties for _Z7addBiasPfPKfii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 10 registers, used 0 barriers, 376 bytes cmem[0]
+ptxas info    : Compile time = 4.136 ms
+ptxas info    : Compiling entry function '_Z8reluBiasPKfS0_Pfii' for 'sm_87'
+ptxas info    : Function properties for _Z8reluBiasPKfS0_Pfii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 12 registers, used 0 barriers, 384 bytes cmem[0]
+ptxas info    : Compile time = 3.873 ms
+ptxas info    : Compiling entry function '_Z9gemmTiledILi16ELb0EEvPKfS1_Pfiiibb' for 'sm_87'
+ptxas info    : Function properties for _Z9gemmTiledILi16ELb0EEvPKfS1_Pfiiibb
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 20 registers, used 1 barriers, 2048 bytes smem, 390 bytes cmem[0]
+ptxas info    : Compile time = 7.640 ms
+ptxas info    : Compiling entry function '_Z9gemmTiledILi16ELb1EEvPKfS1_Pfiiibb' for 'sm_87'
+ptxas info    : Function properties for _Z9gemmTiledILi16ELb1EEvPKfS1_Pfiiibb
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 37 registers, used 1 barriers, 2048 bytes smem, 390 bytes cmem[0]
+ptxas info    : Compile time = 10.928 ms
+ptxas info    : Compiling entry function '_Z9gemmTiledILi32ELb0EEvPKfS1_Pfiiibb' for 'sm_87'
+ptxas info    : Function properties for _Z9gemmTiledILi32ELb0EEvPKfS1_Pfiiibb
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 20 registers, used 1 barriers, 8192 bytes smem, 390 bytes cmem[0]
+ptxas info    : Compile time = 7.445 ms
+ptxas info    : Compiling entry function '_Z9gemmTiledILi32ELb1EEvPKfS1_Pfiiibb' for 'sm_87'
+ptxas info    : Function properties for _Z9gemmTiledILi32ELb1EEvPKfS1_Pfiiibb
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 38 registers, used 1 barriers, 8192 bytes smem, 390 bytes cmem[0]
+ptxas info    : Compile time = 13.731 ms
+ptxas info    : Compiling entry function '_Z9gemmTiledILi8ELb0EEvPKfS1_Pfiiibb' for 'sm_87'
+ptxas info    : Function properties for _Z9gemmTiledILi8ELb0EEvPKfS1_Pfiiibb
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 20 registers, used 1 barriers, 512 bytes smem, 390 bytes cmem[0]
+ptxas info    : Compile time = 7.574 ms
+ptxas info    : Compiling entry function '_Z9gemmTiledILi8ELb1EEvPKfS1_Pfiiibb' for 'sm_87'
+ptxas info    : Function properties for _Z9gemmTiledILi8ELb1EEvPKfS1_Pfiiibb
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 38 registers, used 1 barriers, 512 bytes smem, 390 bytes cmem[0]
+ptxas info    : Compile time = 16.345 ms
+ptxas info    : Compiling entry function '_Z9gemmNaivePKfS0_Pfiiibb' for 'sm_87'
+ptxas info    : Function properties for _Z9gemmNaivePKfS0_Pfiiibb
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers, 390 bytes cmem[0]
+ptxas info    : Compile time = 53.394 ms

@@ -1,0 +1,3 @@
+mode,matrix_size,host_repetitions,wall_time_ms
+sequential,512,15,10.253
+overlapped,512,15,6.1486
